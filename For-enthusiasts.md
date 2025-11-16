@@ -1,0 +1,2 @@
+# 😋 For enthusiasts
+If you want to modify, change something and by this way - don't forget give link for original repository and write any changes in your fork of plugin. And do not forget about license. Under the terms of the GNU GPL v3.0 license, you MUST use the same license in any modification of the original work.
