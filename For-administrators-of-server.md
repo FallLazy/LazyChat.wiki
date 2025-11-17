@@ -1,4 +1,4 @@
-# 🔧 For servers admins.
+## 🔧 For servers admins.
 Here you can found some useful info for Server Administration with LazyChat
 ## 💾 Chat loging.
 By default, plugin logs every player message in console for server.
